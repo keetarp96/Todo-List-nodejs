@@ -117,21 +117,22 @@ const shoppingCategoryList = document.getElementsByClassName('shopping-category-
 const othersCategoryList = document.getElementsByClassName('others-category-list');
 
 document.body.addEventListener('click', (e) => {
-    console.log(e.target);
-    console.log("id", e.target.id);
-    if (e.target.id === 'work-category') {
+    const categorySection = e.target.closest('.category-section');
+    if (!categorySection) return;
+    const id = categorySection.id;
+    if (id === 'work-category') {
         for (let i = 0; i < workCategoryList.length; i++) {
             workCategoryList[i].classList.toggle('show-work-category-list');
         }
-    } else if (e.target.id === 'personal-category') {
+    } else if (id === 'personal-category') {
         for (let i = 0; i < personalCategoryList.length; i++) {
             personalCategoryList[i].classList.toggle('show-personal-category-list');
         }
-    } else if (e.target.id === 'shopping-category') {
+    } else if (id === 'shopping-category') {
         for (let i = 0; i < shoppingCategoryList.length; i++) {
             shoppingCategoryList[i].classList.toggle('show-shopping-category-list');
         }
-    } else if (e.target.id === 'other-category') {
+    } else if (id === 'other-category') {
         for (let i = 0; i < othersCategoryList.length; i++) {
             othersCategoryList[i].classList.toggle('show-others-category-list');
         }

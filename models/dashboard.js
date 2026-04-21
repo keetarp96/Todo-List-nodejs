@@ -1,14 +1,18 @@
 const mongoose = require('mongoose');
-const date = new Date();
-const currentTime = date.getHours() + ":" + date.getMinutes() + ":" + date.getSeconds();
-const currentDate = date.getDate() + " " + getMonth(date.getMonth()) + " " + date.getFullYear();
-console.log(currentDate);
-
 
 function getMonth(monthNumber) {
     const monthsArr = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
     return monthsArr[monthNumber];
+}
 
+function getCurrentTime() {
+    const date = new Date();
+    return date.getHours() + ":" + date.getMinutes() + ":" + date.getSeconds();
+}
+
+function getCurrentDate() {
+    const date = new Date();
+    return date.getDate() + " " + getMonth(date.getMonth()) + " " + date.getFullYear();
 }
 
 const dashboardSchema = mongoose.Schema({
@@ -22,11 +26,11 @@ const dashboardSchema = mongoose.Schema({
     },
     currenttime: {
         type: String,
-        default: currentTime
+        default: getCurrentTime
     },
     currentDate: { 
         type: String,
-        default: currentDate
+        default: getCurrentDate
     },
     date: {
         type: String,

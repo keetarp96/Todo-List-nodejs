@@ -9,20 +9,22 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+ssh://git@github.com/Ankit6098/TO-DO-List-NodeJs.git"
+    "url": "git+https://github.com/keetarp96/Todo-List-nodejs.git"
   },
-  "author": "Ankit",
+  "author": "keetarp96",
   "license": "ISC",
   "bugs": {
-    "url": "https://github.com/Ankit6098/TO-DO-List-NodeJs/issues"
+    "url": "https://github.com/keetarp96/Todo-List-nodejs/issues"
   },
-  "homepage": "https://github.com/Ankit6098/TO-DO-List-NodeJs#readme",
+  "homepage": "https://github.com/keetarp96/Todo-List-nodejs#readme",
   "dependencies": {
     "dotenv": "^16.3.1",
     "ejs": "^3.1.8",
     "express": "^4.18.2",
     "izitoast": "^1.4.0",
-    "mongoose": "^7.0.0",
-    "nodemon": "^2.0.20"
+    "mongoose": "^7.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
   }
 }
